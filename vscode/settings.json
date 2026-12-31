@@ -2,6 +2,7 @@
     "editor.fontFamily": "Consolas,monospace",
     "workbench.colorTheme": "Light Modern",
     "editor.fontSize": 19,
+    "markdown.preview.fontSize": 19,
     // === 资源管理器交互 ===
     "explorer.confirmDelete": false,
     "explorer.confirmPasteNative": false,
@@ -20,8 +21,22 @@
     // Java
     "java.compile.nullAnalysis.mode": "automatic",
     // 主题
-    "diffEditor.ignoreTrimWhitespace": false,
+    "diffEditor.ignoreTrimWhitespace": true,
     "workbench.tree.indent": 24,
     "workbench.tree.renderIndentGuides": "always",
-    "markdown.preview.fontSize": 19
+    "python.defaultInterpreterPath": "~/.venvs/common/bin/python",
+    // git深度是2
+    "git.repositoryScanMaxDepth": 2,
+    "workbench.editorAssociations": {
+        // 默认预览markdown文件
+        "file:/**/*.html": "simpleHtmlViewer.preview",
+        "file:/**/*.htm": "simpleHtmlViewer.preview",
+        "file:/**/*.md": "vscode.markdown.preview.editor"
+    },
+    // Simple HTML Viewer
+    "simpleHtmlViewer.viewer": "webview",
+    "simpleHtmlViewer.autoRefresh": "off",
+    "simpleHtmlViewer.defaultZoom": 100,
+    "simpleHtmlViewer.zoomStep": 10,
+    "simpleHtmlViewer.activeContent": "trustedWorkspaces"
 }
